@@ -471,6 +471,11 @@ Thanks go to these wonderful people ([emoji key](https://allcontributors.org/doc
         <td align="center" valign="top" width="14.28%"><a href="https://github.com/alcatron"><img src="https://avatars.githubusercontent.com/u/27321443?v=4" width="100px;" alt="alcatron"/><br /><sub><b>alcatron</b></sub></a><br /><span title="Code">💻</span></td>
         <td align="center" valign="top" width="14.28%"><a href="https://github.com/mael-chouteau"><img src="https://avatars.githubusercontent.com/u/101983244?v=4" width="100px;" alt="mael-chouteau"/><br /><sub><b>mael-chouteau</b></sub></a><br /><span title="Code">💻</span></td>
         <td align="center" valign="top" width="14.28%"><a href="https://github.com/mixneko"><img src="https://avatars.githubusercontent.com/u/12106753?v=4" width="100px;" alt="mixneko"/><br /><sub><b>mixneko</b></sub></a><br /><span title="Code">💻</span></td>
+        <td align="center" valign="top" width="14.28%"><a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?v=4" width="100px;" alt="TomasVotruba"/><br /><sub><b>TomasVotruba</b></sub></a><br /><span title="Code">💻</span></td>
+      </tr>
+      <tr>
+        <td align="center" valign="top" width="14.28%"><a href="https://github.com/andretorresdg"><img src="https://avatars.githubusercontent.com/u/43342188?v=4" width="100px;" alt="andretorresdg"/><br /><sub><b>andretorresdg</b></sub></a><br /><span title="Code">💻</span></td>
+        <td align="center" valign="top" width="14.28%"><a href="https://github.com/arsalankhan786777"><img src="https://avatars.githubusercontent.com/u/56648169?v=4" width="100px;" alt="arsalankhan786777"/><br /><sub><b>arsalankhan786777</b></sub></a><br /><span title="Code">💻</span></td>
       </tr>
   </tbody>
 </table>
